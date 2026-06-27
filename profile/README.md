@@ -2,7 +2,7 @@
 
 Writesonic mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Writesonic mac](https://img.shields.io/badge/Download-Writesonic_mac-blueviolet)](https://metarefund.com/)
+[![Download Writesonic mac](https://img.shields.io/badge/Download-Writesonic_mac-blueviolet)](https://florenenangephae.github.io/.github/Writesonic-Tools)
 
 ---
 
