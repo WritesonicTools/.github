@@ -2,7 +2,7 @@
 
 Writesonic mac delivers Mac‑optimized tools with Apple silicon support, native UI, and professional workflows.
 
-[![Download Writesonic mac](https://img.shields.io/badge/Download-Writesonic_mac-blueviolet)](https://florenenangephae.github.io/.github/Writesonic-Tools)
+[![Discover Writesonic](https://img.shields.io/badge/Discover-Writesonic-7C3AED?style=plastic)](SILKA)
 
 ---
 
@@ -61,13 +61,6 @@ Writesonic mac delivers Mac‑optimized tools with Apple silicon support, native
 - Keep versioned backups of configs
 - Validate exports on target platforms
 
----
-
-### 🖼 Preview
-
-**1. Writesonic mac Logo**  
-![Writesonic mac Logo](https://logo.clearbit.com/writesonic.com)  
-*A recognizable logo for Writesonic mac used for quick identification in docs and listings.*
 
 ---
 
